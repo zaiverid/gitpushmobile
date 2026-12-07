@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.GitPushMobile" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/gh_primary</item>
+        <item name="colorPrimaryVariant">@color/gh_primary_variant</item>
+        <item name="colorOnPrimary">@color/gh_on_primary</item>
+        <item name="colorSecondary">@color/gh_success</item>
+        <item name="colorSecondaryVariant">@color/gh_success</item>
+        <item name="colorOnSecondary">@color/gh_on_primary</item>
+        <item name="android:colorBackground">@color/gh_background</item>
+        <item name="colorSurface">@color/gh_surface</item>
+        <item name="colorOnSurface">@color/gh_text_primary</item>
+        <item name="colorError">@color/gh_danger</item>
+        <item name="android:windowBackground">@color/gh_background</item>
+        <item name="android:statusBarColor">@color/gh_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">@color/gh_surface</item>
+        <item name="android:fontFamily">@font/roboto</item>
+        <item name="fontFamily">@font/roboto</item>
+        <item name="materialCardViewStyle">@style/Widget.GitPush.CardView</item>
+    </style>
+</resources>

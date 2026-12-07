@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="gh_background">#0D1117</color>
+    <color name="gh_surface">#161B22</color>
+    <color name="gh_surface_elevated">#1C2128</color>
+    <color name="gh_border">#30363D</color>
+
+    <color name="gh_primary">#58A6FF</color>
+    <color name="gh_primary_variant">#388BFD</color>
+    <color name="gh_on_primary">#0D1117</color>
+
+    <color name="gh_success">#3FB950</color>
+    <color name="gh_success_subtle">#132E1B</color>
+    <color name="gh_danger">#F85149</color>
+    <color name="gh_danger_subtle">#3B181A</color>
+    <color name="gh_warning">#D29922</color>
+    <color name="gh_warning_subtle">#34270C</color>
+
+    <color name="gh_text_primary">#E6EDF3</color>
+    <color name="gh_text_secondary">#8B949E</color>
+
+    <color name="gh_shimmer_base">#21262D</color>
+    <color name="gh_shimmer_highlight">#30363D</color>
+
+    <color name="gh_diff_add_bg">#12261E</color>
+    <color name="gh_diff_add_text">#3FB950</color>
+    <color name="gh_diff_del_bg">#331C1E</color>
+    <color name="gh_diff_del_text">#F85149</color>
+</resources>

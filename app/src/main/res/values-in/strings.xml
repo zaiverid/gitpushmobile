@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Identitas Aplikasi -->
+    <string name="app_name">GitPush Mobile</string>
+    <string name="app_tagline">Commit &amp; push langsung dari HP.</string>
+    <string name="app_version_format">Versi %1$s</string>
+    <string name="version_beta">1.0 Beta</string>
+
+    <!-- Navigasi -->
+    <string name="nav_home">Beranda</string>
+    <string name="nav_repos">Repo</string>
+    <string name="nav_files">Berkas</string>
+    <string name="nav_stats">Statistik</string>
+    <string name="nav_profile">Profil</string>
+
+    <!-- Autentikasi / Masuk -->
+    <string name="login_welcome_title">Kirim kode dari mana saja</string>
+    <string name="login_subtitle">Jelajahi berkas di perangkat, buat commit, dan push langsung ke GitHub.</string>
+    <string name="btn_sign_in_github">Masuk dengan GitHub</string>
+    <string name="btn_sign_in_pat">Masuk dengan Personal Access Token</string>
+    <string name="btn_configure_oauth">Atur Klien OAuth</string>
+    <string name="oauth_webview_title">Otorisasi GitHub</string>
+    <string name="oauth_exchanging_token">Menyelesaikan proses masuk…</string>
+    <string name="oauth_not_configured_title">Pengaturan OAuth GitHub</string>
+    <string name="oauth_not_configured_desc">Masukkan Client ID dan Secret Aplikasi OAuth GitHub Anda, atau masuk langsung memakai Personal Access Token (PAT) dengan izin repo.</string>
+    <string name="hint_oauth_client_id">Client ID OAuth GitHub</string>
+    <string name="hint_oauth_client_secret">Client Secret OAuth GitHub</string>
+    <string name="hint_pat_token">ghp_xxxxxxxxxxxxxxxxxxxx</string>
+    <string name="pat_dialog_title">Masuk dengan Token GitHub</string>
+    <string name="pat_dialog_desc">Tempel Personal Access Token GitHub dengan cakupan repo, read:user, dan user:email. Disimpan aman dengan enkripsi AES-256.</string>
+    <string name="btn_continue">Lanjutkan</string>
+    <string name="btn_cancel">Batal</string>
+    <string name="error_empty_token">Masukkan token GitHub yang valid.</string>
+    <string name="error_login_failed">Gagal masuk ke GitHub: %1$s</string>
+    <string name="error_token_expired">Sesi GitHub Anda telah kedaluwarsa. Silakan masuk kembali.</string>
+    <string name="error_offline">Tidak ada koneksi internet. Menampilkan data tersimpan jika tersedia.</string>
+    <string name="error_offline_action">Koneksi internet diperlukan untuk melakukan tindakan ini.</string>
+    <string name="status_signed_in_as">Masuk sebagai @%1$s</string>
+    <string name="scopes_label">Cakupan: repo, read:user, user:email</string>
+
+    <!-- Dasbor Beranda -->
+    <string name="home_greeting">Halo, %1$s</string>
+    <string name="home_recent_repos">Repositori Terbaru</string>
+    <string name="home_quick_actions">Aksi Cepat</string>
+    <string name="action_browse_files">Jelajahi Berkas</string>
+    <string name="action_push_to_repo">Push ke Repo</string>
+    <string name="action_view_stats">Statistik</string>
+    <string name="home_stats_snapshot">Ringkasan Statistik</string>
+    <string name="stat_total_repos">Repositori</string>
+    <string name="stat_total_commits">Commit Terbaru</string>
+    <string name="stat_top_languages">3 Bahasa Teratas</string>
+    <string name="empty_recent_repos_title">Belum ada repositori</string>
+    <string name="empty_recent_repos_desc">Tarik ke bawah untuk menyegarkan atau buat repositori di GitHub untuk mulai mengirim berkas.</string>
+    <string name="btn_refresh">Segarkan</string>
+
+    <!-- Repositori -->
+    <string name="repos_title">Repositori</string>
+    <string name="search_repos_hint">Cari repositori…</string>
+    <string name="sort_recent">Baru Diperbarui</string>
+    <string name="sort_name">Nama (A–Z)</string>
+    <string name="sort_stars">Bintang Terbanyak</string>
+    <string name="repo_private">Privat</string>
+    <string name="repo_public">Publik</string>
+    <string name="repo_updated_at">Diperbarui %1$s</string>
+    <string name="repo_default_branch">Branch: %1$s</string>
+    <string name="btn_push_files_here">Push Berkas ke Sini</string>
+    <string name="btn_commit_history">Riwayat Commit</string>
+    <string name="repo_files_title">Berkas &amp; Folder</string>
+    <string name="repo_readme_title">README</string>
+    <string name="repo_languages_title">Komposisi Bahasa</string>
+    <string name="repo_empty_readme">Tidak ada berkas README di direktori ini.</string>
+    <string name="repo_select_branch">Pilih Branch</string>
+    <string name="repo_root_folder">Akar (/)</string>
+    <string name="error_load_repos">Tidak dapat memuat daftar repositori.</string>
+
+    <!-- Pengelola Berkas -->
+    <string name="files_title">Pengelola Berkas</string>
+    <string name="search_files_hint">Cari berkas di folder…</string>
+    <string name="btn_pick_system_files">Pemilih Sistem</string>
+    <string name="btn_push_selected">Push (%1$d)</string>
+    <string name="btn_clear_selection">Bersihkan</string>
+    <string name="files_selected_count">%1$d dipilih</string>
+    <string name="filter_all">Semua</string>
+    <string name="filter_code">Kode</string>
+    <string name="filter_text">Teks</string>
+    <string name="filter_image">Gambar</string>
+    <string name="filter_other">Lainnya</string>
+    <string name="sort_by_name">Nama</string>
+    <string name="sort_by_date">Tanggal Diubah</string>
+    <string name="sort_by_size">Ukuran Berkas</string>
+    <string name="sort_by_type">Jenis Berkas</string>
+    <string name="view_mode_list">Tampilan Daftar</string>
+    <string name="view_mode_grid">Tampilan Kisi</string>
+    <string name="storage_internal">Penyimpanan Internal</string>
+    <string name="storage_external">Kartu SD / Eksternal</string>
+    <string name="file_info_title">Detail Berkas</string>
+    <string name="file_info_name">Nama</string>
+    <string name="file_info_path">Lokasi</string>
+    <string name="file_info_size">Ukuran</string>
+    <string name="file_info_modified">Diubah</string>
+    <string name="file_info_type">Jenis</string>
+    <string name="file_preview_title">Pratinjau Berkas</string>
+    <string name="file_preview_binary">Pratinjau tidak tersedia untuk berkas biner. Berkas akan dikodekan ke Base64 saat proses push.</string>
+    <string name="file_preview_too_large">Ukuran berkas melebihi 512 KB untuk pratinjau langsung.</string>
+    <string name="file_items_count">%1$d item</string>
+    <string name="empty_folder_title">Folder kosong</string>
+    <string name="empty_folder_desc">Tidak ada berkas yang cocok di sini. Anda juga dapat memilih berkas lewat Pemilih Sistem Android.</string>
+    <string name="permission_storage_title">Izin Penyimpanan Diperlukan</string>
+    <string name="permission_storage_desc">Berikan izin akses penyimpanan untuk menjelajahi folder perangkat, atau gunakan Pemilih Sistem untuk memilih berkas langsung.</string>
+    <string name="btn_grant_permission">Berikan Izin</string>
+    <string name="error_permission_denied">Izin penyimpanan ditolak. Gunakan Pemilih Sistem untuk memilih berkas.</string>
+    <string name="error_file_unreadable">Tidak dapat membaca berkas: %1$s</string>
+    <string name="error_storage_full">Penyimpanan perangkat penuh. Tidak dapat menyimpan berkas sementara.</string>
+    <string name="file_picker_title">Pilih Berkas untuk Push</string>
+    <string name="btn_confirm_selection">Gunakan Pilihan (%1$d)</string>
+
+    <!-- Push ke Repo -->
+    <string name="push_title">Push ke Repositori</string>
+    <string name="push_step_target">Repositori &amp; Branch Tujuan</string>
+    <string name="push_label_repo">Repositori</string>
+    <string name="push_label_branch">Branch</string>
+    <string name="push_label_target_path">Path Direktori Tujuan</string>
+    <string name="push_hint_target_path">mis. src/main (kosongkan untuk direktori akar)</string>
+    <string name="push_label_commit_message">Pesan Commit</string>
+    <string name="push_default_commit_single">Unggah %1$s melalui GitPush Mobile</string>
+    <string name="push_default_commit_multi">Unggah %1$d berkas melalui GitPush Mobile</string>
+    <string name="push_label_files_preview">Daftar Berkas yang Akan Di-commit (%1$d)</string>
+    <string name="push_chunked_badge">Blob Bertahap (&gt;1 MB)</string>
+    <string name="push_binary_badge">Biner Base64</string>
+    <string name="push_text_badge">Teks UTF-8</string>
+    <string name="btn_add_files">Tambah Berkas</string>
+    <string name="btn_commit_and_push">Commit &amp; Push</string>
+    <string name="push_in_progress">Mengirim %1$d dari %2$d: %3$s</string>
+    <string name="push_checking_conflict">Memeriksa berkas yang sudah ada di GitHub…</string>
+    <string name="push_success_message">Berhasil mengirim %1$d berkas ke %2$s</string>
+    <string name="push_partial_message">%1$d berkas terkirim, %2$d dilewati, %3$d gagal</string>
+    <string name="push_view_commit">Lihat Commit</string>
+    <string name="push_retry">Coba Lagi</string>
+    <string name="error_file_too_large">Berkas "%1$s" melebihi batas 25 MB dari GitHub API.</string>
+    <string name="error_no_files_selected">Pilih minimal satu berkas untuk di-push.</string>
+    <string name="error_empty_commit_message">Pesan commit tidak boleh kosong.</string>
+    <string name="error_select_repo">Silakan pilih repositori tujuan.</string>
+
+    <!-- Penyelesaian Konflik -->
+    <string name="conflict_title">Berkas Sudah Ada</string>
+    <string name="conflict_message">"%1$s" sudah tersedia di "%2$s" pada branch %3$s. Tindakan apa yang ingin Anda pilih?</string>
+    <string name="conflict_overwrite">Timpa</string>
+    <string name="conflict_rename">Ubah Nama</string>
+    <string name="conflict_skip">Lewati</string>
+    <string name="conflict_apply_all">Terapkan ke konflik berikutnya</string>
+    <string name="conflict_rename_title">Masukkan Nama Berkas Baru</string>
+
+    <!-- Riwayat & Detail Commit -->
+    <string name="commits_title">Riwayat Commit</string>
+    <string name="filter_branch_label">Branch</string>
+    <string name="filter_author_hint">Saring berdasarkan penulis…</string>
+    <string name="btn_load_more">Muat Commit Lainnya</string>
+    <string name="commit_detail_title">Detail Commit</string>
+    <string name="commit_sha_label">SHA Lengkap</string>
+    <string name="commit_author_label">Penulis</string>
+    <string name="commit_date_label">Waktu Commit</string>
+    <string name="commit_stats_label">Perubahan</string>
+    <string name="commit_stats_format">+%1$d penambahan, -%2$d penghapusan pada %3$d berkas</string>
+    <string name="commit_files_changed">Berkas yang Berubah</string>
+    <string name="commit_copy_sha">Salin SHA</string>
+    <string name="commit_sha_copied">SHA commit disalin ke papan klip</string>
+    <string name="commit_open_browser">Buka di GitHub</string>
+    <string name="empty_commits_title">Tidak ada commit</string>
+    <string name="empty_commits_desc">Coba ganti branch atau hapus penyaring penulis.</string>
+
+    <!-- Statistik Bahasa -->
+    <string name="stats_title">Statistik Bahasa</string>
+    <string name="stats_subtitle">Akumulasi ukuran kode di seluruh repositori Anda</string>
+    <string name="stats_chart_title">Ringkasan Distribusi</string>
+    <string name="stats_ranking_title">Peringkat Bahasa</string>
+    <string name="stats_rank_format">#%1$d</string>
+    <string name="stats_repos_analyzed">%1$d repositori dianalisis</string>
+    <string name="stats_bytes_format">%1$s (%2$s%%)</string>
+    <string name="empty_stats_title">Belum ada data bahasa</string>
+    <string name="empty_stats_desc">Segarkan repositori Anda untuk menghitung peringkat dan grafik bahasa.</string>
+
+    <!-- Profil -->
+    <string name="profile_title">Profil</string>
+    <string name="profile_followers">%1$s Pengikut</string>
+    <string name="profile_following">%1$s Mengikuti</string>
+    <string name="profile_public_repos">%1$s Repo Publik</string>
+    <string name="profile_private_repos">%1$s Repo Privat</string>
+    <string name="profile_top_languages">Bahasa Utama</string>
+    <string name="btn_settings">Pengaturan</string>
+    <string name="btn_logout">Keluar</string>
+    <string name="logout_confirm_title">Keluar Akun</string>
+    <string name="logout_confirm_message">Tindakan ini akan menghapus token GitHub terenkripsi dan membersihkan cache repositori.</string>
+
+    <!-- Pengaturan -->
+    <string name="settings_title">Pengaturan</string>
+    <string name="settings_language">Bahasa</string>
+    <string name="settings_language_current_en">English</string>
+    <string name="settings_language_current_in">Bahasa Indonesia</string>
+    <string name="settings_theme">Tampilan</string>
+    <string name="theme_system">Ikuti Sistem</string>
+    <string name="theme_light">Terang (GitHub Day)</string>
+    <string name="theme_dark">Gelap (GitHub Night)</string>
+    <string name="settings_notifications">Notifikasi Push</string>
+    <string name="settings_notifications_desc">Tampilkan notifikasi status saat unggahan banyak berkas selesai</string>
+    <string name="settings_token">Manajemen Token</string>
+    <string name="settings_token_desc">Lihat token tersamar atau ganti kredensial</string>
+    <string name="token_dialog_title">Token GitHub Aktif</string>
+    <string name="token_masked_label">Token Terenkripsi</string>
+    <string name="btn_regenerate_token">Ganti / Autentikasi Ulang</string>
+    <string name="settings_clear_cache">Bersihkan Cache Lokal</string>
+    <string name="settings_clear_cache_desc">Hapus data repositori, commit, dan statistik bahasa yang tersimpan</string>
+    <string name="cache_cleared_toast">Cache lokal berhasil dibersihkan</string>
+    <string name="settings_about">Tentang GitPush Mobile</string>
+    <string name="settings_about_desc">Versi, lisensi, dan repositori sumber</string>
+
+    <!-- Layar Bahasa -->
+    <string name="language_title">Pilih Bahasa</string>
+    <string name="language_english">English</string>
+    <string name="language_english_sub">Bahasa bawaan aplikasi</string>
+    <string name="language_indonesian">Bahasa Indonesia</string>
+    <string name="language_indonesian_sub">Terjemahan Bahasa Indonesia akurat</string>
+
+    <!-- Layar Tentang -->
+    <string name="about_title">Tentang</string>
+    <string name="about_description">GitPush Mobile memudahkan pengembang menelusuri penyimpanan perangkat, memilih berkas, serta melakukan commit dan push langsung ke repositori GitHub melalui GitHub REST API v3.</string>
+    <string name="about_license_label">Lisensi</string>
+    <string name="about_license_value">Lisensi MIT</string>
+    <string name="about_repo_label">Repositori Proyek</string>
+    <string name="about_repo_url">https://github.com/gitpush-mobile/gitpush-mobile</string>
+    <string name="about_disclaimer">Penafian: GitPush Mobile adalah klien sumber terbuka independen dan tidak berafiliasi dengan atau didukung oleh GitHub, Inc.</string>
+
+    <!-- Deskripsi Konten & Aksesibilitas -->
+    <string name="cd_app_logo">Logo GitPush Mobile</string>
+    <string name="cd_user_avatar">Foto profil pengguna</string>
+    <string name="cd_back">Kembali</string>
+    <string name="cd_search">Cari</string>
+    <string name="cd_sort">Urutkan item</string>
+    <string name="cd_view_mode">Ubah tampilan daftar atau kisi</string>
+    <string name="cd_file_icon">Ikon berkas</string>
+    <string name="cd_language_icon">Ikon bahasa pemrograman</string>
+    <string name="cd_repo_visibility">Ikon visibilitas repositori</string>
+    <string name="cd_open_settings">Buka pengaturan</string>
+    <string name="cd_commit_author_avatar">Avatar penulis commit</string>
+    <string name="cd_empty_illustration">Ilustrasi status kosong</string>
+</resources>

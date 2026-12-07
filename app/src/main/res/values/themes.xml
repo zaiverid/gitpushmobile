@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.GitPushMobile" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/gh_primary</item>
+        <item name="colorPrimaryVariant">@color/gh_primary_variant</item>
+        <item name="colorOnPrimary">@color/gh_on_primary</item>
+        <item name="colorSecondary">@color/gh_success</item>
+        <item name="colorSecondaryVariant">@color/gh_success</item>
+        <item name="colorOnSecondary">@color/gh_on_primary</item>
+        <item name="android:colorBackground">@color/gh_background</item>
+        <item name="colorSurface">@color/gh_surface</item>
+        <item name="colorOnSurface">@color/gh_text_primary</item>
+        <item name="colorError">@color/gh_danger</item>
+        <item name="android:windowBackground">@color/gh_background</item>
+        <item name="android:statusBarColor">@color/gh_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/gh_surface</item>
+        <item name="android:fontFamily">@font/roboto</item>
+        <item name="fontFamily">@font/roboto</item>
+        <item name="materialCardViewStyle">@style/Widget.GitPush.CardView</item>
+    </style>
+
+    <style name="Theme.GitPushMobile.Splash" parent="Theme.GitPushMobile">
+        <item name="android:windowBackground">@color/gh_background</item>
+    </style>
+
+    <style name="Widget.GitPush.CardView" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/gh_surface</item>
+        <item name="strokeColor">@color/gh_border</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cardElevation">2dp</item>
+        <item name="cardCornerRadius">12dp</item>
+    </style>
+
+    <style name="Widget.GitPush.PrimaryButton" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/gh_primary</item>
+        <item name="android:textColor">@color/gh_on_primary</item>
+        <item name="cornerRadius">20dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:fontFamily">@font/roboto</item>
+    </style>
+
+    <style name="Widget.GitPush.SuccessButton" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/gh_success</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="cornerRadius">20dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:fontFamily">@font/roboto</item>
+    </style>
+
+    <style name="Widget.GitPush.OutlinedButton" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">@color/gh_border</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="android:textColor">@color/gh_text_primary</item>
+        <item name="cornerRadius">20dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:fontFamily">@font/roboto</item>
+    </style>
+
+    <style name="TextAppearance.GitPush.Monospace" parent="TextAppearance.MaterialComponents.Body2">
+        <item name="android:fontFamily">@font/jetbrains_mono</item>
+        <item name="fontFamily">@font/jetbrains_mono</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+</resources>

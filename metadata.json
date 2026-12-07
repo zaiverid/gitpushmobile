@@ -1,0 +1,6 @@
+{
+  "name": "GitPush Mobile",
+  "description": "Commit & push from your phone. GitHub client in Java with built-in file manager, multi-file push, commit history, and language statistics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

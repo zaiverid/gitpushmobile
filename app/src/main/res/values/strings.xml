@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Identity -->
+    <string name="app_name">GitPush Mobile</string>
+    <string name="app_tagline">Commit &amp; push from your phone.</string>
+    <string name="app_version_format">Version %1$s</string>
+    <string name="version_beta">1.0 Beta</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_repos">Repos</string>
+    <string name="nav_files">Files</string>
+    <string name="nav_stats">Stats</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Auth / Login -->
+    <string name="login_welcome_title">Ship code from anywhere</string>
+    <string name="login_subtitle">Browse device files, commit changes, and push straight to GitHub.</string>
+    <string name="btn_sign_in_github">Sign in with GitHub</string>
+    <string name="btn_sign_in_pat">Sign in with Personal Access Token</string>
+    <string name="btn_configure_oauth">Configure OAuth Client</string>
+    <string name="oauth_webview_title">GitHub Authorization</string>
+    <string name="oauth_exchanging_token">Completing sign-in…</string>
+    <string name="oauth_not_configured_title">GitHub OAuth Setup</string>
+    <string name="oauth_not_configured_desc">Enter your GitHub OAuth App Client ID and Secret, or sign in immediately using a Personal Access Token (PAT) with repo scope.</string>
+    <string name="hint_oauth_client_id">GitHub OAuth Client ID</string>
+    <string name="hint_oauth_client_secret">GitHub OAuth Client Secret</string>
+    <string name="hint_pat_token">ghp_xxxxxxxxxxxxxxxxxxxx</string>
+    <string name="pat_dialog_title">Sign in with GitHub Token</string>
+    <string name="pat_dialog_desc">Paste a GitHub Personal Access Token with repo, read:user, and user:email scopes. Stored securely with AES-256 encryption.</string>
+    <string name="btn_continue">Continue</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="error_empty_token">Please enter a valid GitHub token.</string>
+    <string name="error_login_failed">GitHub sign-in failed: %1$s</string>
+    <string name="error_token_expired">Your GitHub session expired. Please sign in again.</string>
+    <string name="error_offline">No internet connection. Showing cached data where available.</string>
+    <string name="error_offline_action">An internet connection is required for this action.</string>
+    <string name="status_signed_in_as">Signed in as @%1$s</string>
+    <string name="scopes_label">Scopes: repo, read:user, user:email</string>
+
+    <!-- Home Dashboard -->
+    <string name="home_greeting">Hello, %1$s</string>
+    <string name="home_recent_repos">Recent Repositories</string>
+    <string name="home_quick_actions">Quick Actions</string>
+    <string name="action_browse_files">Browse Files</string>
+    <string name="action_push_to_repo">Push to Repo</string>
+    <string name="action_view_stats">Statistics</string>
+    <string name="home_stats_snapshot">Statistics Snapshot</string>
+    <string name="stat_total_repos">Repositories</string>
+    <string name="stat_total_commits">Recent Commits</string>
+    <string name="stat_top_languages">Top 3 Languages</string>
+    <string name="empty_recent_repos_title">No repositories yet</string>
+    <string name="empty_recent_repos_desc">Pull to refresh or create a repository on GitHub to start pushing files.</string>
+    <string name="btn_refresh">Refresh</string>
+
+    <!-- Repositories -->
+    <string name="repos_title">Repositories</string>
+    <string name="search_repos_hint">Search repositories…</string>
+    <string name="sort_recent">Recently Updated</string>
+    <string name="sort_name">Name (A–Z)</string>
+    <string name="sort_stars">Most Stars</string>
+    <string name="repo_private">Private</string>
+    <string name="repo_public">Public</string>
+    <string name="repo_updated_at">Updated %1$s</string>
+    <string name="repo_default_branch">Branch: %1$s</string>
+    <string name="btn_push_files_here">Push Files Here</string>
+    <string name="btn_commit_history">Commit History</string>
+    <string name="repo_files_title">Files &amp; Folders</string>
+    <string name="repo_readme_title">README</string>
+    <string name="repo_languages_title">Language Breakdown</string>
+    <string name="repo_empty_readme">No README found in this directory.</string>
+    <string name="repo_select_branch">Select Branch</string>
+    <string name="repo_root_folder">Root (/)</string>
+    <string name="error_load_repos">Unable to load repositories.</string>
+
+    <!-- File Manager -->
+    <string name="files_title">File Manager</string>
+    <string name="search_files_hint">Search files in folder…</string>
+    <string name="btn_pick_system_files">System Picker</string>
+    <string name="btn_push_selected">Push (%1$d)</string>
+    <string name="btn_clear_selection">Clear</string>
+    <string name="files_selected_count">%1$d selected</string>
+    <string name="filter_all">All</string>
+    <string name="filter_code">Code</string>
+    <string name="filter_text">Text</string>
+    <string name="filter_image">Images</string>
+    <string name="filter_other">Other</string>
+    <string name="sort_by_name">Name</string>
+    <string name="sort_by_date">Date Modified</string>
+    <string name="sort_by_size">File Size</string>
+    <string name="sort_by_type">File Type</string>
+    <string name="view_mode_list">List View</string>
+    <string name="view_mode_grid">Grid View</string>
+    <string name="storage_internal">Internal Storage</string>
+    <string name="storage_external">SD / External</string>
+    <string name="file_info_title">File Details</string>
+    <string name="file_info_name">Name</string>
+    <string name="file_info_path">Path</string>
+    <string name="file_info_size">Size</string>
+    <string name="file_info_modified">Modified</string>
+    <string name="file_info_type">Type</string>
+    <string name="file_preview_title">File Preview</string>
+    <string name="file_preview_binary">Binary file preview is not available. It will be Base64-encoded during push.</string>
+    <string name="file_preview_too_large">File is larger than 512 KB for inline preview.</string>
+    <string name="file_items_count">%1$d items</string>
+    <string name="empty_folder_title">Folder is empty</string>
+    <string name="empty_folder_desc">No matching files found here. You can also browse using the Android System Picker.</string>
+    <string name="permission_storage_title">Storage Access Needed</string>
+    <string name="permission_storage_desc">Grant storage permission to browse device folders, or use the System Picker to select individual files.</string>
+    <string name="btn_grant_permission">Grant Permission</string>
+    <string name="error_permission_denied">Storage permission denied. Use System Picker to choose files.</string>
+    <string name="error_file_unreadable">Cannot read file: %1$s</string>
+    <string name="error_storage_full">Device storage is full. Unable to cache temporary file.</string>
+    <string name="file_picker_title">Select Files to Push</string>
+    <string name="btn_confirm_selection">Use Selected (%1$d)</string>
+
+    <!-- Push to Repo -->
+    <string name="push_title">Push to Repository</string>
+    <string name="push_step_target">Target Repository &amp; Branch</string>
+    <string name="push_label_repo">Repository</string>
+    <string name="push_label_branch">Branch</string>
+    <string name="push_label_target_path">Target Directory Path</string>
+    <string name="push_hint_target_path">e.g. src/main (leave empty for root)</string>
+    <string name="push_label_commit_message">Commit Message</string>
+    <string name="push_default_commit_single">Upload %1$s via GitPush Mobile</string>
+    <string name="push_default_commit_multi">Upload %1$d files via GitPush Mobile</string>
+    <string name="push_label_files_preview">Files Queued for Commit (%1$d)</string>
+    <string name="push_chunked_badge">Chunked Blob (&gt;1 MB)</string>
+    <string name="push_binary_badge">Base64 Binary</string>
+    <string name="push_text_badge">UTF-8 Text</string>
+    <string name="btn_add_files">Add Files</string>
+    <string name="btn_commit_and_push">Commit &amp; Push</string>
+    <string name="push_in_progress">Pushing %1$d of %2$d: %3$s</string>
+    <string name="push_checking_conflict">Checking existing files on GitHub…</string>
+    <string name="push_success_message">Successfully pushed %1$d file(s) to %2$s</string>
+    <string name="push_partial_message">Pushed %1$d file(s), %2$d skipped, %3$d failed</string>
+    <string name="push_view_commit">View Commit</string>
+    <string name="push_retry">Retry</string>
+    <string name="error_file_too_large">File "%1$s" exceeds the 25 MB GitHub API limit.</string>
+    <string name="error_no_files_selected">Select at least one file to push.</string>
+    <string name="error_empty_commit_message">Commit message cannot be empty.</string>
+    <string name="error_select_repo">Please select a target repository.</string>
+
+    <!-- Conflict Resolution -->
+    <string name="conflict_title">File Already Exists</string>
+    <string name="conflict_message">"%1$s" already exists at "%2$s" on branch %3$s. How would you like to proceed?</string>
+    <string name="conflict_overwrite">Overwrite</string>
+    <string name="conflict_rename">Rename</string>
+    <string name="conflict_skip">Skip</string>
+    <string name="conflict_apply_all">Apply to remaining conflicts</string>
+    <string name="conflict_rename_title">Enter New Filename</string>
+
+    <!-- Commit History & Detail -->
+    <string name="commits_title">Commit History</string>
+    <string name="filter_branch_label">Branch</string>
+    <string name="filter_author_hint">Filter by author…</string>
+    <string name="btn_load_more">Load More Commits</string>
+    <string name="commit_detail_title">Commit Details</string>
+    <string name="commit_sha_label">Full SHA</string>
+    <string name="commit_author_label">Author</string>
+    <string name="commit_date_label">Committed</string>
+    <string name="commit_stats_label">Changes</string>
+    <string name="commit_stats_format">+%1$d additions, -%2$d deletions across %3$d files</string>
+    <string name="commit_files_changed">Changed Files</string>
+    <string name="commit_copy_sha">Copy SHA</string>
+    <string name="commit_sha_copied">Commit SHA copied to clipboard</string>
+    <string name="commit_open_browser">Open on GitHub</string>
+    <string name="empty_commits_title">No commits found</string>
+    <string name="empty_commits_desc">Try switching branches or clearing the author filter.</string>
+
+    <!-- Language Statistics -->
+    <string name="stats_title">Language Statistics</string>
+    <string name="stats_subtitle">Aggregated byte usage across your repositories</string>
+    <string name="stats_chart_title">Distribution Overview</string>
+    <string name="stats_ranking_title">Language Ranking</string>
+    <string name="stats_rank_format">#%1$d</string>
+    <string name="stats_repos_analyzed">%1$d repositories analyzed</string>
+    <string name="stats_bytes_format">%1$s (%2$s%%)</string>
+    <string name="empty_stats_title">No language data yet</string>
+    <string name="empty_stats_desc">Sync your repositories to calculate language rankings and charts.</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profile</string>
+    <string name="profile_followers">%1$s Followers</string>
+    <string name="profile_following">%1$s Following</string>
+    <string name="profile_public_repos">%1$s Public Repos</string>
+    <string name="profile_private_repos">%1$s Private Repos</string>
+    <string name="profile_top_languages">Top Languages</string>
+    <string name="btn_settings">Settings</string>
+    <string name="btn_logout">Sign Out</string>
+    <string name="logout_confirm_title">Sign Out</string>
+    <string name="logout_confirm_message">This will remove your encrypted GitHub token and clear cached repositories.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_language_current_en">English</string>
+    <string name="settings_language_current_in">Bahasa Indonesia</string>
+    <string name="settings_theme">Appearance</string>
+    <string name="theme_system">Follow System</string>
+    <string name="theme_light">Light (GitHub Day)</string>
+    <string name="theme_dark">Dark (GitHub Night)</string>
+    <string name="settings_notifications">Push Notifications</string>
+    <string name="settings_notifications_desc">Show status notifications when multi-file uploads complete</string>
+    <string name="settings_token">Token Management</string>
+    <string name="settings_token_desc">View masked token or replace credentials</string>
+    <string name="token_dialog_title">Active GitHub Token</string>
+    <string name="token_masked_label">Encrypted Token</string>
+    <string name="btn_regenerate_token">Replace / Re-authenticate</string>
+    <string name="settings_clear_cache">Clear Local Cache</string>
+    <string name="settings_clear_cache_desc">Remove cached repositories, commits, and language stats</string>
+    <string name="cache_cleared_toast">Local cache cleared</string>
+    <string name="settings_about">About GitPush Mobile</string>
+    <string name="settings_about_desc">Version, license, and source repository</string>
+
+    <!-- Language Screen -->
+    <string name="language_title">Choose Language</string>
+    <string name="language_english">English</string>
+    <string name="language_english_sub">Default application language</string>
+    <string name="language_indonesian">Bahasa Indonesia</string>
+    <string name="language_indonesian_sub">Terjemahan Bahasa Indonesia</string>
+
+    <!-- About Screen -->
+    <string name="about_title">About</string>
+    <string name="about_description">GitPush Mobile lets developers browse device storage, select files, and commit or push directly to GitHub repositories using the GitHub REST API v3.</string>
+    <string name="about_license_label">License</string>
+    <string name="about_license_value">MIT License</string>
+    <string name="about_repo_label">Project Repository</string>
+    <string name="about_repo_url">https://github.com/gitpush-mobile/gitpush-mobile</string>
+    <string name="about_disclaimer">Disclaimer: GitPush Mobile is an independent open-source client and is not affiliated with or endorsed by GitHub, Inc.</string>
+
+    <!-- Content Descriptions & Accessibility -->
+    <string name="cd_app_logo">GitPush Mobile logo</string>
+    <string name="cd_user_avatar">User profile avatar</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_search">Search</string>
+    <string name="cd_sort">Sort items</string>
+    <string name="cd_view_mode">Toggle grid or list view</string>
+    <string name="cd_file_icon">File icon</string>
+    <string name="cd_language_icon">Programming language icon</string>
+    <string name="cd_repo_visibility">Repository visibility icon</string>
+    <string name="cd_open_settings">Open settings</string>
+    <string name="cd_commit_author_avatar">Commit author avatar</string>
+    <string name="cd_empty_illustration">Empty state illustration</string>
+</resources>
